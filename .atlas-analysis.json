@@ -1,0 +1,155 @@
+{
+  "projectType": "framework",
+  "projectName": "Rikugan",
+  "projectDescription": "A reverse-engineering agent framework for IDA Pro and Binary Ninja with LLM-powered analysis, autonomous exploration, and binary modification capabilities",
+  "theme": "aspen",
+  "primaryColor": "#6B46C1",
+  "lightColor": "#9F7AEA",
+  "darkColor": "#553C9A",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "installation",
+              "quickstart"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/agent-loop",
+              "concepts/tools",
+              "concepts/skills",
+              "concepts/exploration-mode",
+              "concepts/plan-mode",
+              "concepts/memory"
+            ]
+          },
+          {
+            "group": "Features",
+            "pages": [
+              "features/chat-interface",
+              "features/exploration",
+              "features/deobfuscation",
+              "features/patching",
+              "features/subagents",
+              "features/mutation-tracking"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/configuration",
+              "guides/providers",
+              "guides/custom-skills",
+              "guides/mcp-integration",
+              "guides/script-approval"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Reference",
+        "groups": [
+          {
+            "group": "Tools",
+            "pages": [
+              "reference/tools/overview",
+              "reference/tools/navigation",
+              "reference/tools/analysis",
+              "reference/tools/decompiler",
+              "reference/tools/annotations",
+              "reference/tools/types",
+              "reference/tools/ida-microcode",
+              "reference/tools/binja-il"
+            ]
+          },
+          {
+            "group": "Skills",
+            "pages": [
+              "reference/skills/overview",
+              "reference/skills/malware-analysis",
+              "reference/skills/deobfuscation",
+              "reference/skills/vulnerability-audit",
+              "reference/skills/ctf"
+            ]
+          },
+          {
+            "group": "Architecture",
+            "pages": [
+              "reference/architecture/overview",
+              "reference/architecture/agent-loop",
+              "reference/architecture/turn-events",
+              "reference/architecture/tool-framework",
+              "reference/architecture/session-management"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Development",
+        "groups": [
+          {
+            "group": "Extending Rikugan",
+            "pages": [
+              "development/creating-tools",
+              "development/creating-skills",
+              "development/adding-hosts",
+              "development/provider-integration"
+            ]
+          },
+          {
+            "group": "Contributing",
+            "pages": [
+              "development/setup",
+              "development/standards",
+              "development/testing"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Multi-host plugin for IDA Pro and Binary Ninja",
+    "Generator-based agentic loop with streaming UI",
+    "60+ specialized reverse engineering tools",
+    "Autonomous exploration mode with subagents",
+    "Natural language binary patching and modification",
+    "Multi-tab chat with session persistence",
+    "Custom skill system with 12 built-in skills",
+    "MCP client integration for external tools",
+    "Mutation tracking with full undo support",
+    "Multi-provider LLM support (Claude, GPT, Gemini, Ollama)",
+    "IL/microcode manipulation for deobfuscation",
+    "Persistent memory system (RIKUGAN.md)"
+  ],
+  "publicApiSurface": [
+    "AgentLoop.run(user_message)",
+    "@tool decorator",
+    "ToolRegistry",
+    "SessionControllerBase",
+    "BackgroundAgentRunner",
+    "SubagentRunner",
+    "SkillRegistry",
+    "LLMProvider (ABC)",
+    "exploration_report pseudo-tool",
+    "spawn_subagent pseudo-tool",
+    "save_memory pseudo-tool",
+    "phase_transition pseudo-tool",
+    "/plan command",
+    "/modify command",
+    "/explore command",
+    "/undo command",
+    "/memory command",
+    "/mcp command",
+    "/doctor command",
+    "RikuganPlugin (IDA Pro entry point)",
+    "rikugan_binaryninja (Binary Ninja entry point)"
+  ]
+}
